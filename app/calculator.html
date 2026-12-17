@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AngularJS calculator (local)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        .row {
+            margin-bottom: 12px;
+        }
+        label {
+            display: inline-block;
+            width: 60px;
+        }
+        input, select {
+            padding: 4px 8px;
+            font-size: 14px;
+        }
+        #result {
+            font-weight: bold;
+            font-size: 18px;
+            margin-left: 6px;
+        }
+        .error {
+            color: #b00020;
+        }
+    </style>
+</head>
+<body>
+    <h1>AngularJS calculator (local)</h1>
+
+    <div class="row">
+        <label for="a">a =</label>
+        <input id="first" type="number" step="any" value="0">
+    </div>
+
+    <div class="row">
+        <label for="b">b =</label>
+        <input id="second" type="number" step="any" value="0">
+    </div>
+
+    <div class="row">
+        <label for="op">operation:</label>
+        <select id="operation">
+            <option value="+">+</option>
+            <option value="-">-</option>
+            <option value="*">*</option>
+            <option value="/">/</option>
+            <option value="**">**</option>
+        </select>
+    </div>
+
+    <div class="row">
+        <span id="first-mirror">0</span>
+        <span id="op-mirror">+</span>
+        <span id="second-mirror">0</span>
+        <span>=</span>
+        <span id="result">0</span>
+    </div>
+
+    <script>
+        // Имитируем поведение AngularJS: результат пересчитывается
+        // автоматически при любом изменении input/select.
+        const first   = document.getElementById("first");
+        const second  = document.getElementById("second");
+        const op      = document.getElementById("operation");
+        const result  = document.getElementById("result");
+        const firstM  = document.getElementById("first-mirror");
+        const secondM = document.getElementById("second-mirror");
+        const opM     = document.getElementById("op-mirror");
+
+        function compute() {
+            const a = parseFloat(first.value);
+            const b = parseFloat(second.value);
+            const operator = op.value;
+
+            firstM.textContent  = isNaN(a) ? "0" : a;
+            secondM.textContent = isNaN(b) ? "0" : b;
+            opM.textContent     = operator;
+
+            let value;
+            switch (operator) {
+                case "+":  value = a + b; break;
+                case "-":  value = a - b; break;
+                case "*":  value = a * b; break;
+                case "/":
+                    // Как и в оригинальном AngularJS-калькуляторе:
+                    // деление на ноль → null
+                    value = (b === 0) ? null : a / b;
+                    break;
+                case "**": value = Math.pow(a, b); break;
+                default:   value = null;
+            }
+
+            result.textContent = (value === null) ? "null" : value;
+            result.classList.toggle("error", value === null);
+        }
+
+        first.addEventListener("input", compute);
+        second.addEventListener("input", compute);
+        op.addEventListener("change", compute);
+
+        compute();
+    </script>
+</body>
+</html>
