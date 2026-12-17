@@ -1,21 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="49b346b2-b540-4776-93fc-da91df066264" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    <list default="true" id="49b346b2-b540-4776-93fc-da91df066264" name="Changes" comment="7">
+      <change afterPath="$PROJECT_DIR$/.idea/PTPM-VKI-kuznetsov.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/dataSources.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/database.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/database.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/parser.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/parser.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/__init__.py" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/fixtures/page.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_database.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_database.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_parser.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_parser.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/fixtures/comments.html" beforeDir="false" afterPath="$PROJECT_DIR$/tests/fixtures/comments.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="ff915a20-2242-4793-8e46-6d86931dab6f" value="" />
+    </colors>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_BRANCH_BY_REPOSITORY">
@@ -24,6 +29,65 @@
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000001172251" />
+      <entry key="S2" value="1.0032904485975265" />
+      <entry key="S5" value="1.10160195024804" />
+      <entry key="S10" value="1.3187506082316394" />
+      <entry key="S30" value="1.6830990385145133" />
+      <entry key="S60" value="1.8264980571752805" />
+      <entry key="M2" value="1.9091193855458592" />
+      <entry key="M5" value="1.9626055634930561" />
+      <entry key="M10" value="1.9811246421801139" />
+      <entry key="M15" value="1.9873765057529185" />
+      <entry key="M30" value="1.9936682070756406" />
+      <entry key="H1" value="1.996829076158817" />
+      <entry key="H2" value="1.9984132792380203" />
+      <entry key="H4" value="1.9992063246587364" />
+      <entry key="D1" value="1.9998676770107446" />
+      <entry key="W1" value="1.9999810956437303" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9726549474122855" />
+      <entry key="MS500" value="0.9944701687752646" />
+      <entry key="S2" value="1.0017930299398394" />
+      <entry key="S5" value="1.0996488021470265" />
+      <entry key="S10" value="1.3162716165112966" />
+      <entry key="S30" value="1.681430151165549" />
+      <entry key="S60" value="1.8254975917405252" />
+      <entry key="M2" value="1.908571304591389" />
+      <entry key="M5" value="1.9623739381543093" />
+      <entry key="M10" value="1.9810066837930878" />
+      <entry key="M15" value="1.9872973838938723" />
+      <entry key="M30" value="1.9936284031355977" />
+      <entry key="H1" value="1.9968091131452497" />
+      <entry key="H2" value="1.9984032824338502" />
+      <entry key="H4" value="1.999201322427734" />
+      <entry key="D1" value="1.999866842773395" />
+      <entry key="W1" value="1.9999809764539282" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 4,
@@ -37,11 +101,17 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Python.parser.executor": "Run",
+    "Python.save_page.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "Lab__5",
     "ignore.virus.scanning.warn.message": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
@@ -87,8 +157,17 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1797466664237</updated>
-      <workItem from="1797466665350" duration="303000" />
+      <workItem from="1797466665350" duration="3137000" />
     </task>
+    <task id="LOCAL-00001" summary="7">
+      <option name="closed" value="true" />
+      <created>1797467082808</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797467082808</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -104,5 +183,14 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="6" />
+    <MESSAGE value="7" />
+    <option name="LAST_COMMIT_MESSAGE" value="7" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/PTPM_VKI_kuznetsov$save_page.coverage" NAME="save_page Coverage Results" MODIFIED="1797468384993" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+    <SUITE FILE_PATH="coverage/PTPM_VKI_kuznetsov$parser.coverage" NAME="parser Coverage Results" MODIFIED="1797468164821" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/src" />
   </component>
 </project>
